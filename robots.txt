@@ -1,0 +1,13 @@
+# The landing pages are open to every crawler. The paths below are the
+# signed-in teacher app: nothing to read there without an account.
+User-agent: *
+Allow: /
+Disallow: /classes
+Disallow: /subject/
+Disallow: /calendar
+Disallow: /account
+Disallow: /admin
+Disallow: /demo/
+Disallow: /invite
+
+Sitemap: https://graderails.com/sitemap.xml
